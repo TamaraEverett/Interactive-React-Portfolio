@@ -1,4 +1,4 @@
-# React Portfolio (Starter)
+# React Portfolio
 
 A ready-to-run React portfolio scaffold, styled like a code editor: a tab
 bar for navigation, a file-explorer sidebar listing your 8 weekly
