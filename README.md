@@ -11,7 +11,7 @@ before you deploy.
 ## Links
 
 GitHub repo link: https://github.com/TamaraEverett/Interactive-React-Portfolio.git
-Render live link:
+Render live link: https://interactive-react-portfolio.onrender.com
 
 ## What's inside
 
